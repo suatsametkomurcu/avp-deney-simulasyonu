@@ -1,0 +1,8 @@
+Merkur 3.7
+Venus 8.87
+Dunya 9.81
+Mars 3.71
+Jupiter 24.79
+Saturn 10.44
+Uranus 8.69
+Neptun 11.15
